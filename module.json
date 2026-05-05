@@ -1,0 +1,20 @@
+{
+  "id": "inoraxilum",
+  "title": "Inoraxilum",
+  "description": "inoraxilum",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "CptShape"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "system": ["dnd5e"],
+  "socket": true,
+  "scripts": ["scripts/main.js"],
+  "esmodules": [],
+  "styles": []
+}
