@@ -1,7 +1,7 @@
 {
-  "id": "inoraxilum",
-  "title": "Inoraxilum",
-  "description": "inoraxilum",
+  "id": "ulunavir",
+  "title": "Ulunavir",
+  "description": "ulunavir",
   "version": "0.1.0",
   "authors": [
     {
@@ -12,9 +12,22 @@
     "minimum": "13",
     "verified": "13"
   },
-  "system": ["dnd5e"],
-  "socket": true,
-  "scripts": ["scripts/main.js"],
-  "esmodules": [],
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system"
+      }
+    ]
+  },
+  "scripts": [
+    "scripts/cptshape-abilities.js",
+    "scripts/cptshape-guide.js",
+    "scripts/cptshape-math.js",
+    "scripts/cptshape-races.js",
+    "scripts/cptshape-spellschools.js",
+    "scripts/cptshape-ulunavir.js",
+    "scripts/cptshape-weapons.js"
+  ],
   "styles": []
 }
